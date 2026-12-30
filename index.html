@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HV Esportes Caça e Pesca</title>
+<meta name="claude:search" content="Proposta de site da HV Esportes, loja de armas, caça, pesca e tiro esportivo em Joinville. Página escura em preto, bronze e vermelho, com mira telescópica interativa sobre a parede de armas, setores da loja, guia de documentação (posse, CR, transferência) e como chegar.">
+<meta name="description" content="Loja de caça, pesca, camping e tiro esportivo no Vila Nova, em Joinville. Carabinas de pressão, cutelaria, balestras, iscas e despachante para CR e posse.">
+<link rel="icon" href="img/favicon.png">
+<style>
+@font-face{font-family:Saira;font-weight:400;font-display:swap;src:url(fontes/saira-400.woff2) format("woff2")}
+@font-face{font-family:Saira;font-weight:500;font-display:swap;src:url(fontes/saira-500.woff2) format("woff2")}
+@font-face{font-family:Saira;font-weight:600;font-display:swap;src:url(fontes/saira-600.woff2) format("woff2")}
+@font-face{font-family:"Saira Extra Condensed";font-weight:800;font-display:swap;src:url(fontes/titulo-800.woff2) format("woff2")}
+:root{color-scheme:dark;--bg:#0f0d0c;--steel:#1b1817;--ink:#f1ebe3;--dim:#b9afa4;--red:#e3211c;--wood:#c9975a;--paper:#dcd6cc;--dark:#17130f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Saira,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Saira Extra Condensed",Impact,sans-serif;font-weight:800;text-transform:uppercase;line-height:.98;margin:0;text-wrap:balance}
+h2{font-size:clamp(46px,6vw,80px);line-height:.92}h3{font-size:38px}
+p{margin:0;max-width:62ch}a{color:inherit}img{display:block;width:100%;height:auto}
+.w{width:min(1240px,100% - 40px);margin-inline:auto}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;font-weight:600;text-decoration:none;background:var(--red);color:#fff;border:0;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);transition:background .2s}
+.b:hover{background:#b91511}.b.g{background:#f1ebe3;color:#17130f}.b.g:hover{background:#fff}
+:focus-visible{outline:3px solid var(--wood);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:#0f0d0cf2;border-bottom:1px solid #332c27}
+.top .w{display:flex;align-items:center;gap:26px;height:68px}
+.top img{width:58px}.top a{text-decoration:none}
+.top nav{display:flex;gap:26px;margin-left:auto;font-weight:500}.top nav a{padding:12px 0}.top nav a:hover{color:var(--wood)}
+.top .b{min-height:44px;padding:6px 18px}
+@media(max-width:820px){.top nav{display:none}.top .b{margin-left:auto}}
+.hero{position:relative;overflow:hidden;background:var(--bg)}
+.hero .w{position:relative;z-index:3;min-height:min(780px,calc(100svh - 68px));display:flex;align-items:center;pointer-events:none}
+.txt{width:min(500px,100%);padding:48px 0;pointer-events:none}.txt a{pointer-events:auto}
+.txt h1{font-size:clamp(62px,8.4vw,116px);line-height:1}
+.txt p{margin:22px 0 28px;font-size:18px;color:#ddd3c8}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.wall{position:absolute;inset:0 0 0 36%;cursor:none;touch-action:pan-y}
+.wall img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:50% 78%}
+.wall .dim{filter:brightness(.36) saturate(.8)}
+.wall::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg),#0f0d0c00 34%),linear-gradient(0deg,var(--bg),#0f0d0c00 18%);pointer-events:none}
+.lens{position:absolute;inset:0;clip-path:circle(var(--r) at var(--x) var(--y));z-index:1}
+.lens img{transform:scale(1.22);transform-origin:var(--x) var(--y)}
+.wall{--x:58%;--y:44%;--r:clamp(105px,13vw,190px)}
+.ret{position:absolute;z-index:2;left:var(--x);top:var(--y);width:calc(var(--r)*2.12);aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none;overflow:visible}
+@media(max-width:820px){
+.hero .w{min-height:0;display:block;padding-top:min(82vw,430px)}.txt{padding:0 0 40px}
+.wall{inset:0 0 auto 0;height:min(100vw,520px)}.wall::after{background:linear-gradient(0deg,var(--bg),#0f0d0c00 34%)}
+.wall{--x:52%;--y:40%}.txt .b{flex:1 1 200px}}
+</style>
+<header class="top"><div class="w">
+<a href="#inicio" aria-label="HV Esportes, início"><img src="img/logo.webp" alt="HV Esportes Caça e Pesca" width="536" height="504"></a>
+<nav aria-label="Principal"><a href="#loja">A loja</a><a href="#pressao">Carabinas</a><a href="#documentos">Documentação</a><a href="#visite">Como chegar</a></nav>
+<a class="b" href="https://wa.me/5547989132196" target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
+<main>
+<section class="hero" id="inicio">
+<div class="wall" id="wall">
+<img class="dim" src="img/arsenal.jpg" alt="Parede da loja com o nome HV Esportes e armas trancadas em vitrine de vidro" width="1088" height="1210">
+<div class="lens"><img src="img/arsenal.jpg" alt="" width="1088" height="1210"></div>
+<svg class="ret" viewBox="0 0 212 212" aria-hidden="true" fill="none"><circle cx="106" cy="106" r="102" stroke="#080706" stroke-width="8"/><circle cx="106" cy="106" r="97.500" stroke="#6d635a" stroke-width="1"/><path d="M10 106H78M134 106H202M106 134V202M106 10V78" stroke="#0a0807" stroke-width="3.200"/><path d="M78 106H134M106 78V134" stroke="#0a0807" stroke-width=".8"/><circle cx="106" cy="106" r="2.800" fill="#ff2a22"/></svg>
+</div>
+<div class="w"><div class="txt">
+<h1>O arsenal da caça, da pesca e do tiro</h1>
+<p>Do anzol à carabina, com despachante próprio para cuidar da sua documentação. Venha conhecer a nova loja no Vila Nova, em Joinville.</p>
+<div class="cta"><a class="b" href="#visite">Quero visitar a loja</a><a class="b g" href="#documentos">Preciso de CR ou posse</a></div>
+</div></div>
+</section>
+
+<style>
+.loja{padding:84px 0 96px}
+.loja .hd{display:grid;grid-template-columns:1.2fr 1fr;gap:20px 60px;align-items:end;margin-bottom:36px}.hd p{color:var(--dim)}
+.set{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px}
+.set a{position:relative;display:block;overflow:hidden;height:340px;text-decoration:none;grid-column:span 4;background:var(--steel)}
+.set a.l{grid-column:span 7;height:420px}.set a.m{grid-column:span 5;height:420px}
+.set img{height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}.set a:hover img{transform:scale(1.05)}
+.set span{position:absolute;inset:auto 0 0;padding:80px 22px 18px;background:linear-gradient(0deg,#0b0908f2 25%,#0b090800);color:#d9cfc4;font-size:16px;line-height:1.4}
+.set b{display:block;font:800 42px/1 "Saira Extra Condensed",Impact,sans-serif;text-transform:uppercase;color:#fff;margin-bottom:6px}
+.mais{margin-top:26px;color:var(--dim)}.mais b{color:var(--ink)}
+@media(max-width:820px){.loja{padding:56px 0 64px}.loja .hd{grid-template-columns:minmax(0,1fr)}.set{gap:8px}.set a,.set a.l,.set a.m{grid-column:span 12;height:270px}}
+</style>
+<section class="loja" id="loja"><div class="w">
+<div class="hd"><h2>Cada parede é um motivo para entrar</h2><p>Um pouco do que espera por você na HV Esportes. Escolha um setor e pergunte no WhatsApp o que está disponível hoje.</p></div>
+<div class="set" id="set"></div>
+<p class="mais"><b>Também na loja:</b> artigos de camping, acessórios, itens de defesa e manutenção. Armas de fogo são atendidas somente no balcão, com a documentação exigida por lei.</p>
+</div></section>
+
+<style>
+.pres{position:relative;background:#17120e;overflow:hidden}
+.pres .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:60px;align-items:center;padding:84px 0}
+.pres p{margin:18px 0;color:#d6cbbf}
+.duo{display:grid;grid-template-columns:3fr 2fr;gap:12px;align-items:end}.duo img{height:470px;object-fit:cover}.duo img+img{height:350px;object-position:78% 50%}
+.mod{list-style:none;padding:0;margin:26px 0 30px;border-top:1px solid #4b3c2d}.mod li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid #4b3c2d;color:var(--dim)}.mod b{font:800 27px/1.1 "Saira Extra Condensed",Impact,sans-serif;text-transform:uppercase;color:var(--ink)}
+@media(max-width:900px){.pres .w{grid-template-columns:minmax(0,1fr);gap:32px;padding:56px 0}.duo{order:-1}.duo img{height:320px}.duo img+img{height:240px}}
+</style>
+<section class="pres" id="pressao"><div class="w">
+<div><h2>Carabinas de pressão para ver de perto</h2>
+<p>Madeira, aço, luneta e peso na mão: isso não dá para sentir pela tela. Peça para a equipe mostrar os modelos e explicar as diferenças entre eles.</p>
+<ul class="mod"><li><b>Kuzey K400</b><span>coronha em madeira</span></li><li><b>Kuzey Tulga</b><span>calibre 5.5</span></li></ul>
+<a class="b" href="https://wa.me/5547989132196?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20quero%20saber%20das%20carabinas%20de%20press%C3%A3o." target="_blank" rel="noopener">Perguntar sobre carabinas</a></div>
+<div class="duo"><img src="img/carabina.jpg" alt="Atendente da HV Esportes segurando uma carabina de pressão Kuzey com luneta" loading="lazy"><img src="img/alvo.jpg" alt="Luneta em primeiro plano e alvo de papel ao fundo" loading="lazy"></div>
+</div></section>
+
+<style>
+.doc{background:var(--paper);color:var(--dark);padding:88px 0}
+.doc :focus-visible{outline-color:var(--red)}
+.doc .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:60px;align-items:start}
+.doc .in>div>p{margin:18px 0 28px;color:#443b32}
+.tabs{display:grid;gap:8px}
+.tabs button{font:600 17px/1.3 Saira,Arial,sans-serif;text-align:left;min-height:58px;padding:12px 18px;border:2px solid #17130f;background:none;color:inherit;cursor:pointer}
+.tabs button:hover{background:#cbc3b6}.tabs button[aria-pressed=true]{background:#17130f;color:#fff}
+.ficha{background:#f6f3ed;padding:34px 36px 36px;clip-path:polygon(0 0,calc(100% - 34px) 0,100% 34px,100% 100%,0 100%)}
+.ficha>p{margin:10px 0 16px;color:#51473d}
+.ficha label{display:flex;gap:14px;align-items:flex-start;padding:11px 0;border-top:1px solid #d3cabd;cursor:pointer;line-height:1.45}
+.ficha input{appearance:none;flex:none;width:24px;height:24px;margin:1px 0 0;border:2px solid #17130f;display:grid;place-items:center;cursor:pointer}
+.ficha input:checked{background:var(--red);border-color:var(--red)}.ficha input:checked::after{content:"";width:6px;height:12px;border:solid #fff;border-width:0 3px 3px 0;transform:translateY(-2px) rotate(45deg)}
+.ficha .b{width:100%;margin-top:20px}
+.cac{display:grid;grid-template-columns:1fr 1fr;margin-top:56px;border-top:2px solid #17130f}.cac div{padding:24px 30px 0 0}.cac div+div{padding-left:30px;border-left:2px solid #17130f}
+.cac h3{font-size:clamp(44px,6vw,72px)}.cac p{margin-top:8px}
+.lei{margin-top:36px;font-size:15px;color:#51473d;max-width:90ch}
+@media(max-width:900px){.doc{padding:56px 0}.doc .in{grid-template-columns:minmax(0,1fr);gap:28px}.ficha{padding:28px 20px}}
+@media(max-width:560px){.cac{grid-template-columns:minmax(0,1fr)}.cac div+div{padding-left:0;border-left:0;border-top:2px solid #17130f;margin-top:22px}}
+</style>
+<section class="doc" id="documentos"><div class="w">
+<div class="in"><div><h2>A papelada fica com o nosso despachante</h2>
+<p>Escolha o seu caso, marque o que você já tem e mande a lista pronta para a equipe. Você já chega na loja sabendo o que falta.</p>
+<div class="tabs" id="tabs"></div></div>
+<div class="ficha" aria-live="polite"><h3 id="ft"></h3><p id="fd"></p><div id="fl"></div><a class="b" id="fa" href="https://wa.me/5547988141639" target="_blank" rel="noopener">Enviar minha lista ao despachante</a></div></div>
+<div class="cac"><div><h3>CAC</h3><p>É a pessoa: colecionador, atirador desportivo ou caçador.</p></div><div><h3>CR</h3><p>É o documento: o Certificado de Registro que comprova o seu cadastro como CAC.</p></div></div>
+<p class="lei">Lista de orientação, com base na Lei 10.826/2003 e no Decreto 11.615/2023. A autorização é decisão da autoridade competente e a exigência pode mudar. Confirme a relação atual com o despachante.</p>
+</div></section>
+
+<style>
+.x21{background:var(--red);color:#fff}
+.x21 .w{display:grid;grid-template-columns:auto 1fr auto;gap:10px 44px;align-items:center;padding:34px 0}
+.x21 b{font:800 clamp(120px,17vw,220px)/.78 "Saira Extra Condensed",Impact,sans-serif;padding-bottom:.04em}
+.x21 p{margin-top:10px}
+@media(max-width:900px){.x21 .w{grid-template-columns:minmax(0,1fr);gap:20px;padding:40px 0}.x21 .b{justify-self:start}}
+.pes{position:relative;min-height:560px;display:flex;align-items:flex-end;overflow:hidden}
+.pes>img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:50% 40%}.pes::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0f0d0cf5,#0f0d0c1a 75%)}
+.pes .w{position:relative;z-index:1;padding:200px 0 56px;display:grid;grid-template-columns:1.2fr 1fr;gap:20px 60px;align-items:end}
+@media(max-width:820px){.pes .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="x21"><div class="w"><b>21x</b><div><h2>Parcele no cartão de crédito</h2><p>Monte o kit completo e divida em até 21 vezes. Sujeito à taxa da máquina.</p></div><a class="b g" href="https://wa.me/5547989132196?text=Ol%C3%A1%21%20Quero%20simular%20um%20parcelamento%20no%20cart%C3%A3o." target="_blank" rel="noopener">Simular parcelas</a></div></section>
+<section class="pes"><img src="img/praia.jpg" alt="Pescador com a camisa da HV Esportes na beira do mar" loading="lazy"><div class="w"><h2>Do balcão para a beira do mar</h2><p>Vara, molinete, isca artificial e isca natural para o rio ou para a praia. Conte onde você vai pescar e saia com o kit certo.</p></div></section>
+
+<style>
+.vis{background:var(--steel)}
+.vis>img{height:min(41vw,600px);object-fit:cover;object-position:50% 0}
+.vis .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 60px;padding:56px 0 64px}
+.vis address{font-style:normal;font-size:20px;line-height:1.45;margin-top:18px}
+.vis dl{margin:0 0 28px;border-top:1px solid #443b34}.vis dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;padding:12px 0;border-bottom:1px solid #443b34}.vis dt{color:var(--dim)}.vis dd{margin:0;font-weight:600}
+@media(max-width:820px){.vis>img{height:auto}.vis .w{grid-template-columns:minmax(0,1fr);padding:36px 0 52px}}
+footer{padding:48px 0 60px;color:var(--dim);font-size:15px}
+footer .w{display:grid;grid-template-columns:150px 1fr;gap:36px;align-items:center}footer p{max-width:85ch}footer p+p{margin-top:10px}
+@media(max-width:820px){footer{padding-bottom:110px}footer .w{grid-template-columns:minmax(0,1fr)}footer img{width:130px}}
+.bar{display:none}
+@media(max-width:820px){.bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;inset:auto 0 0;z-index:30}.bar a{display:grid;place-items:center;min-height:56px;background:var(--red);color:#fff;font-weight:600;text-decoration:none}.bar a+a{background:#f1ebe3;color:#17130f}}
+</style>
+<section class="vis" id="visite"><img src="img/fachada.jpg" alt="Fachada da HV Esportes Caça e Pesca" loading="lazy">
+<div class="w"><div><h2>Passa aqui na XV</h2>
+<address>Rua XV de Novembro, 7143<br>Vila Nova, Joinville, SC<br>CEP 89237-003</address></div>
+<div><dl><div><dt>Loja</dt><dd><a href="https://wa.me/5547989132196" target="_blank" rel="noopener">(47) 98913-2196</a></dd></div><div><dt>Documentação</dt><dd><a href="https://wa.me/5547988141639" target="_blank" rel="noopener">(47) 98814-1639</a></dd></div><div><dt>Instagram</dt><dd><a href="https://www.instagram.com/hvesportes_/" target="_blank" rel="noopener">@hvesportes_</a></dd></div><div><dt>Horário</dt><dd>Confirme pelo WhatsApp</dd></div></dl>
+<div class="cta"><a class="b" href="https://www.google.com/maps/dir/?api=1&destination=Rua+XV+de+Novembro+7143+Vila+Nova+Joinville+SC" target="_blank" rel="noopener">Traçar rota</a><a class="b g" href="https://wa.me/5547989132196?text=Ol%C3%A1%21%20Quero%20visitar%20a%20loja.%20Qual%20o%20hor%C3%A1rio%20de%20hoje%3F" target="_blank" rel="noopener">Perguntar o horário</a></div></div></div></section>
+</main>
+<footer><div class="w"><img src="img/logo.webp" alt="HV Esportes Caça e Pesca" loading="lazy" width="536" height="504"><div>
+<p>Este site não vende armas de fogo nem munições. A aquisição depende de autorização da autoridade competente e do cumprimento dos requisitos legais, com atendimento presencial. Conteúdo destinado a maiores de 18 anos.</p>
+<p>Proposta de site, com informações e imagens dos perfis públicos da loja no Instagram. Conteúdo sujeito à aprovação da HV Esportes.</p></div></div></footer>
+<div class="bar"><a href="https://wa.me/5547989132196" target="_blank" rel="noopener">WhatsApp</a><a href="#visite">Como chegar</a></div>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const wa=(n,t)=>`https://wa.me/55${n}?text=${encodeURIComponent(t)}`;
+const SETORES=[
+ ['l','cutelaria','Cutelaria','Uma parede inteira de facas de caça e campo','cutelaria'],
+ ['m','molinetes','Molinetes e varas','Para rio, costão e praia','molinetes e varas'],
+ ['','iscas','Iscas','Artificiais em todas as cores, e naturais','iscas'],
+ ['','balestras','Balestras','E acessórios de tiro','balestras'],
+ ['','botas','Botas e chapéus','Bonés, cintos e roupa de campo','botas e chapéus'],
+ ['l','camisas','Camisas de pesca','Manga longa, com estampa de peixe','camisas de pesca'],
+ ['m','luneta','Carabinas de pressão','Com luneta, em madeira ou sintético','carabinas de pressão']];
+$('set').innerHTML=SETORES.map(([c,i,t,d,q])=>`<a class="${c}" href="${i==='luneta'?'#pressao':wa('47989132196',`Olá! Vi o site e quero saber de ${q}.`)}"${i==='luneta'?'':' target="_blank" rel="noopener"'}><img src="img/${i}.jpg" alt="" loading="lazy"><span><b>${t}</b>${d}</span></a>`).join('');
+
+const CASOS=[
+ {b:'Quero ter uma arma em casa',t:'Posse de arma de fogo',d:'Autorização para manter a arma em casa. Posse não é porte.',l:['Tenho 25 anos ou mais','Documento de identificação','Justificativa de efetiva necessidade, com fatos concretos','Certidões criminais: Federal, Estadual, Militar e Eleitoral','Comprovante de ocupação lícita e de residência','Comprovante de capacidade técnica, com instrutor credenciado','Laudo de aptidão psicológica','Declaração de cofre ou lugar seguro em casa']},
+ {b:'Quero ser atirador, caçador ou colecionador',t:'Emissão do CR',d:'Atirador desportivo a partir de 18 anos. Caça excepcional e coleção exigem 25.',l:['Tenho a idade mínima da atividade','Documento de identificação','Certidões criminais','Comprovante de ocupação lícita e de residência','Comprovante de capacidade técnica','Laudo de aptidão psicológica','Sei em qual atividade quero me registrar']},
+ {b:'Já tenho CR ou registro e preciso renovar',t:'Renovação',d:'Comece antes do vencimento. Mande a data e o despachante diz por onde ir.',l:['CR ou registro da arma em mãos','Sei a data de vencimento','Documento de identificação','Comprovante de residência atualizado','Certidões criminais atualizadas']},
+ {b:'Vou comprar ou vender uma arma usada',t:'Transferência',d:'A arma só troca de mãos depois da autorização. Fale com o despachante antes de fechar negócio.',l:['Registro da arma no nome do vendedor','Documentos do vendedor','Documentos do comprador','Comprador cumpre os requisitos para adquirir']}];
+let k=0;const ok=CASOS.map(c=>c.l.map(()=>false));
+const link=()=>{const c=CASOS[k],p=c.l.filter((_,i)=>ok[k][i]),f=c.l.filter((_,i)=>!ok[k][i]);
+ $('fa').href=wa('47988141639',`Olá! Preciso de ajuda com: ${c.t}.${p.length?`\n\nJá tenho:\n- ${p.join('\n- ')}`:''}${f.length?`\n\nFalta ou tenho dúvida:\n- ${f.join('\n- ')}`:''}`)};
+const show=()=>{const c=CASOS[k];$('ft').textContent=c.t;$('fd').textContent=c.d;
+ $('fl').innerHTML=c.l.map((t,i)=>`<label for="d${i}"><input type="checkbox" id="d${i}"${ok[k][i]?' checked':''}>${t}</label>`).join('');
+ [...$('tabs').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===k));link()};
+$('tabs').innerHTML=CASOS.map(c=>`<button type="button">${c.b}</button>`).join('');
+[...$('tabs').children].forEach((b,i)=>b.addEventListener('click',()=>{k=i;show()}));
+$('fl').addEventListener('change',e=>{ok[k][+e.target.id.slice(1)]=e.target.checked;link()});
+show();
+
+/* mira: segue o ponteiro; parada, passeia devagar pela parede */
+const wall=$('wall'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let tx=.58,ty=.44,x=tx,y=ty,last=-1e4,vis=true;
+wall.addEventListener('pointermove',e=>{const r=wall.getBoundingClientRect();tx=(e.clientX-r.left)/r.width;ty=(e.clientY-r.top)/r.height;last=performance.now();if(still)put(tx,ty)});
+const put=(a,b)=>{wall.style.setProperty('--x',a*100+'%');wall.style.setProperty('--y',b*100+'%')};
+const loop=t=>{if(!vis)return;if(t-last>2500){tx=.6+.17*Math.sin(t/3100);ty=.45+.13*Math.sin(t/2300+1)}x+=(tx-x)*.09;y+=(ty-y)*.09;put(x,y);requestAnimationFrame(loop)};
+if(!still)new IntersectionObserver(([e])=>{const was=vis;vis=e.isIntersecting;if(vis&&(!was||!loop.on)){loop.on=1;requestAnimationFrame(loop)}}).observe(wall);
+}
+</script>
+</body>
+</html>
