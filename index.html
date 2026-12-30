@@ -17,7 +17,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Saira,Arial,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Saira Extra Condensed",Impact,sans-serif;font-weight:800;text-transform:uppercase;line-height:.98;margin:0;text-wrap:balance}
-h2{font-size:clamp(46px,6vw,80px);line-height:.92}h3{font-size:38px}
+h2{font-size:clamp(46px,6vw,80px);line-height:1}h3{font-size:38px}
 p{margin:0;max-width:62ch}a{color:inherit}img{display:block;width:100%;height:auto}
 .w{width:min(1240px,100% - 40px);margin-inline:auto}
 .b{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;font-weight:600;text-decoration:none;background:var(--red);color:#fff;border:0;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);transition:background .2s}
@@ -56,7 +56,7 @@ p{margin:0;max-width:62ch}a{color:inherit}img{display:block;width:100%;height:au
 </style>
 <header class="top"><div class="w">
 <a href="#inicio" aria-label="HV Esportes, início"><img src="img/logo.webp" alt="HV Esportes Caça e Pesca" width="536" height="504"></a>
-<nav aria-label="Principal"><a href="#loja">A loja</a><a href="#pressao">Carabinas</a><a href="#documentos">Documentação</a><a href="#visite">Como chegar</a></nav>
+<nav aria-label="Principal"><a href="#loja">A loja</a><a href="#armas">Armas de fogo</a><a href="#pressao">Carabinas</a><a href="#documentos">Documentação</a><a href="#visite">Como chegar</a></nav>
 <a class="b" href="https://wa.me/5547989132196" target="_blank" rel="noopener">WhatsApp</a>
 </div></header>
 <main>
@@ -68,7 +68,7 @@ p{margin:0;max-width:62ch}a{color:inherit}img{display:block;width:100%;height:au
 </div>
 <div class="w"><div class="txt">
 <h1>O arsenal da caça, da pesca e do tiro</h1>
-<p>Do anzol à carabina, com despachante próprio para cuidar da sua documentação. Venha conhecer a nova loja no Vila Nova, em Joinville.</p>
+<p>Armas de fogo, carabinas de pressão, facas e tudo para a pescaria, com despachante próprio para a sua documentação. Venha conhecer a nova loja no Vila Nova, em Joinville.</p>
 <div class="cta"><a class="b" href="#visite">Quero visitar a loja</a><a class="b g" href="#documentos">Preciso de CR ou posse</a></div>
 </div></div>
 </section>
@@ -88,7 +88,25 @@ p{margin:0;max-width:62ch}a{color:inherit}img{display:block;width:100%;height:au
 <section class="loja" id="loja"><div class="w">
 <div class="hd"><h2>Cada parede é um motivo para entrar</h2><p>Um pouco do que espera por você na HV Esportes. Escolha um setor e pergunte no WhatsApp o que está disponível hoje.</p></div>
 <div class="set" id="set"></div>
-<p class="mais"><b>Também na loja:</b> artigos de camping, acessórios, itens de defesa e manutenção. Armas de fogo são atendidas somente no balcão, com a documentação exigida por lei.</p>
+<p class="mais"><b>Também na loja:</b> artigos de camping, acessórios, itens de defesa e manutenção.</p>
+</div></section>
+
+<style>
+.arm{background:var(--wood);color:var(--dark)}
+.arm .w{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:60px;align-items:center;padding:84px 0}
+.arm img{height:600px;object-fit:cover;object-position:62% 88%}
+.arm p{margin-top:18px}
+.arm ol{list-style:none;margin:26px 0 30px;padding:0;border-top:2px solid #17130f}
+.arm li{padding:13px 0;border-bottom:2px solid #17130f}.arm li b{display:block;font:800 28px/1.1 "Saira Extra Condensed",Impact,sans-serif;text-transform:uppercase}
+.arm .b{background:#17130f}.arm .b:hover{background:#3a2f25}.arm :focus-visible{outline-color:#17130f}
+@media(max-width:900px){.arm .w{grid-template-columns:minmax(0,1fr);gap:32px;padding:56px 0}.arm img{height:340px}}
+</style>
+<section class="arm" id="armas"><div class="w">
+<img src="img/arsenal.jpg" alt="Vitrine trancada com revólver, pistolas e espingardas na HV Esportes" loading="lazy">
+<div><h2>Armas de fogo, só no balcão</h2>
+<p>Revólveres, pistolas, espingardas e carabinas, com atendimento de quem conhece. Você vê de perto, tira as dúvidas e compra dentro da lei.</p>
+<ol><li><b>Conversa na loja</b>A equipe entende o seu uso e mostra as opções.</li><li><b>Documentação</b>O despachante monta o pedido de autorização.</li><li><b>Compra</b>Feita na loja, depois da autorização aprovada.</li><li><b>Registro e retirada</b>A arma sai da loja já registrada no seu nome.</li></ol>
+<a class="b" href="#documentos">Ver o que preciso ter</a></div>
 </div></section>
 
 <style>
@@ -170,7 +188,7 @@ footer .w{display:grid;grid-template-columns:150px 1fr;gap:36px;align-items:cent
 <div class="cta"><a class="b" href="https://www.google.com/maps/dir/?api=1&destination=Rua+XV+de+Novembro+7143+Vila+Nova+Joinville+SC" target="_blank" rel="noopener">Traçar rota</a><a class="b g" href="https://wa.me/5547989132196?text=Ol%C3%A1%21%20Quero%20visitar%20a%20loja.%20Qual%20o%20hor%C3%A1rio%20de%20hoje%3F" target="_blank" rel="noopener">Perguntar o horário</a></div></div></div></section>
 </main>
 <footer><div class="w"><img src="img/logo.webp" alt="HV Esportes Caça e Pesca" loading="lazy" width="536" height="504"><div>
-<p>Este site não vende armas de fogo nem munições. A aquisição depende de autorização da autoridade competente e do cumprimento dos requisitos legais, com atendimento presencial. Conteúdo destinado a maiores de 18 anos.</p>
+<p>A HV Esportes vende armas de fogo e munições somente na loja física, para quem tem a autorização da autoridade competente e cumpre os requisitos legais. Não há venda pelo site. Conteúdo destinado a maiores de 18 anos.</p>
 <p>Proposta de site, com informações e imagens dos perfis públicos da loja no Instagram. Conteúdo sujeito à aprovação da HV Esportes.</p></div></div></footer>
 <div class="bar"><a href="https://wa.me/5547989132196" target="_blank" rel="noopener">WhatsApp</a><a href="#visite">Como chegar</a></div>
 
